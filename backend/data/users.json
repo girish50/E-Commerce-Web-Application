@@ -1,0 +1,26 @@
+[
+  {
+    "id": "user-1",
+    "name": "AURA Admin",
+    "email": "admin@aura.com",
+    "password": "admin123",
+    "role": "admin",
+    "createdAt": "2026-05-21T10:52:56.456Z"
+  },
+  {
+    "id": "user-2",
+    "name": "Jane Doe",
+    "email": "customer@aura.com",
+    "password": "customer123",
+    "role": "customer",
+    "createdAt": "2026-05-21T10:52:56.458Z"
+  },
+  {
+    "name": "hari",
+    "email": "hari@gmail.com",
+    "password": "hari123",
+    "role": "customer",
+    "id": "user-1779362473658",
+    "createdAt": "2026-05-21T11:21:13.658Z"
+  }
+]

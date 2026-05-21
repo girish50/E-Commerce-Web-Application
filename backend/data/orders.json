@@ -1,0 +1,142 @@
+[
+  {
+    "items": [
+      {
+        "productId": "prod-7",
+        "title": "AURA BeamProjector",
+        "price": 599.99,
+        "image": "https://images.unsplash.com/photo-1535016120720-40c646be5580?w=800&auto=format&fit=crop&q=80",
+        "quantity": 1
+      },
+      {
+        "productId": "prod-6",
+        "title": "AURA SoundBuds Air",
+        "price": 129.99,
+        "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&auto=format&fit=crop&q=80",
+        "quantity": 3
+      },
+      {
+        "productId": "prod-5",
+        "title": "AURA ChargeDock Duo",
+        "price": 59.99,
+        "image": "https://images.unsplash.com/photo-1622445262465-2481c4574875?w=800&auto=format&fit=crop&q=80",
+        "quantity": 3
+      }
+    ],
+    "totalPrice": 1169.93,
+    "customerDetails": {
+      "name": "girish varma",
+      "email": "girishvarma.22@gmail.com",
+      "address": "Tenneti Nagar, Muralinagar, Madhavadhara, Visakhapatnam, 530007",
+      "phone": "+917731813344"
+    },
+    "paymentMethod": "Card (Mock)",
+    "status": "Delivered",
+    "id": "ord-281362",
+    "createdAt": "2026-05-21T10:47:03.693Z"
+  },
+  {
+    "items": [
+      {
+        "productId": "prod-2",
+        "title": "AURA GlowSphere Lamp",
+        "price": 79.99,
+        "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop&q=80",
+        "quantity": 3
+      },
+      {
+        "productId": "prod-1",
+        "title": "AURA SoundMax Pro",
+        "price": 299.99,
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80",
+        "quantity": 1
+      },
+      {
+        "productId": "prod-8",
+        "title": "AURA ErgoDesk Merino Mat",
+        "price": 49.99,
+        "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&auto=format&fit=crop&q=80",
+        "quantity": 2
+      }
+    ],
+    "totalPrice": 639.94,
+    "customerDetails": {
+      "name": "girish varma",
+      "email": "girishvarma.22@gmail.com",
+      "address": "Tenneti Nagar, Muralinagar, Madhavadhara, Visakhapatnam, 530007",
+      "phone": "+917731813344"
+    },
+    "paymentMethod": "Card (Mock)",
+    "status": "Delivered",
+    "userId": "user-2",
+    "id": "ord-709226",
+    "createdAt": "2026-05-21T10:57:03.370Z"
+  },
+  {
+    "items": [
+      {
+        "productId": "prod-7",
+        "title": "AURA BeamProjector",
+        "price": 599.99,
+        "image": "https://images.unsplash.com/photo-1535016120720-40c646be5580?w=800&auto=format&fit=crop&q=80",
+        "quantity": 1
+      },
+      {
+        "productId": "prod-6",
+        "title": "AURA SoundBuds Air",
+        "price": 129.99,
+        "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&auto=format&fit=crop&q=80",
+        "quantity": 2
+      },
+      {
+        "productId": "prod-3",
+        "title": "AURA Chrono X Smartwatch",
+        "price": 199.99,
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=80",
+        "quantity": 1
+      },
+      {
+        "productId": "prod-8",
+        "title": "AURA ErgoDesk Merino Mat",
+        "price": 49.99,
+        "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&auto=format&fit=crop&q=80",
+        "quantity": 1
+      }
+    ],
+    "totalPrice": 1109.95,
+    "customerDetails": {
+      "name": "harsha",
+      "email": "harsha45@gmail.com",
+      "address": "chrandra nagar, postoffice street, Visakhapatnam, 530034",
+      "phone": "+911234567891"
+    },
+    "paymentMethod": "Card (Mock)",
+    "status": "Delivered",
+    "userId": "user-2",
+    "id": "ord-248161",
+    "createdAt": "2026-05-21T11:11:33.474Z"
+  },
+  {
+    "items": [
+      {
+        "productId": "prod-1",
+        "title": "AURA SoundMax Pro",
+        "price": 299.99,
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80",
+        "quantity": 1
+      }
+    ],
+    "totalPrice": 299.99,
+    "customerDetails": {
+      "name": "hari",
+      "email": "hari@gmail.com",
+      "address": "duvvada, near railway station, visakhapatnam, 530008",
+      "phone": "123478596"
+    },
+    "paymentMethod": "Card (Mock)",
+    "status": "Delivered",
+    "userId": "user-1779362473658",
+    "id": "ord-712430",
+    "createdAt": "2026-05-21T11:24:19.583Z"
+  }
+]
